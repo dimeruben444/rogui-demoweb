@@ -18,8 +18,8 @@
   - Incluir Schema.org JSON-LD (`Plumber` / `HVACBusiness`) y sección FAQ orientada a motores generativos.
 
 ## 3. Stack Técnico y Arquitectura de Archivos
-- **Frontend:** HTML5 semántico + Bootstrap 5.3 (por CDN) + Sass (`@use` / `@forward`, nunca `@import`) + Vanilla JS (ES6+).
-- **Prohibido:** Vite, Webpack, Node bundlers, React/Vue, jQuery, GSAP/ScrollTrigger (usar Vanilla JS + `requestAnimationFrame` para el SVG).
+- **Frontend:** HTML5 semántico + Bootstrap 5.3 (por CDN) + Sass (`@use` / `@forward`, nunca `@import`) + Vanilla JS (ES6+) + GSAP 3.12.5 + ScrollTrigger cargados por CDN.
+- **Prohibido:** Vite, Webpack, Node bundlers, React/Vue, jQuery
 - **Compilación CSS:** Editar únicamente archivos en `scss/`. Compilar hacia `css/main.css` (nunca editar `css/main.css` a mano).
 - **Compatibilidad futura Django:** Mantener bloques semánticos limpios (`<header>`, `<main>`, `<footer>`), tarjetas repetitivas idénticas y rutas relativas preparadas para migrar a `{% static %}` y DTL.
 

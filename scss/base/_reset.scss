@@ -1,0 +1,11 @@
+@use '../abstracts/variables' as tokens;
+
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { color: tokens.$color-text; background: tokens.$color-surface; }
+img, svg { max-width: 100%; }
+a { text-underline-offset: 0.18em; }
+button, a { -webkit-tap-highlight-color: transparent; }
+@media (max-width: 767.98px) {
+  .site-header__link, .site-header__phone, .site-header__toggle, .btn-rogi { min-height: 44px; }
+}
+:focus-visible { outline: 3px solid tokens.$color-water; outline-offset: 3px; }

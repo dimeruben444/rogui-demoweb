@@ -1,0 +1,52 @@
+@use '../abstracts/variables' as tokens;
+@use '../abstracts/mixins' as mixins;
+
+.roadmap-section { position: relative; z-index: 2; overflow: hidden; background-color: #F8FAFC; }
+.roadmap-section__header { max-width: 720px; margin: 0 auto 32px; text-align: center; }
+.roadmap-section__eyebrow { margin-bottom: 16px; color: tokens.$color-accent; font-size: .8125rem; font-weight: 700; letter-spacing: .08em; }
+.roadmap-section__header h2 { margin-bottom: 16px; color: tokens.$color-navy; }
+.roadmap-section__intro { margin: 0; color: tokens.$color-text-muted; }
+.pipe-stage { position: relative; width: 100%; aspect-ratio: 12 / 5; margin: 0; }
+.pipe-stage__svg { display: block; width: 100%; height: 100%; }
+.pipe-step { position: absolute; z-index: 1; padding: 16px; border: 1px solid rgb(15 41 74 / 16%); border-radius: 8px; background: rgb(248 250 252 / 93%); box-shadow: 0 8px 24px rgb(15 41 74 / 10%); opacity: 0; transform: translateY(16px); }
+.pipe-step h3 { margin-bottom: 8px; color: tokens.$color-navy; font-family: tokens.$font-display; font-size: clamp(.875rem, 1.3vw, 1.125rem); line-height: 1.3; }
+.pipe-step p { margin: 0; color: tokens.$color-text; font-size: clamp(.75rem, 1vw, .9375rem); line-height: 1.45; }
+.pipe-step--1 { top: 5%; left: 7%; width: 28%; }
+.pipe-step--2 { top: 29%; left: 33%; width: 30%; }
+.pipe-step--3 { top: 60%; left: 15%; width: 33%; }
+.pipe-step--4 { top: 72%; left: 50%; width: 34%; }
+.pipe-mobile { position: relative; max-width: 680px; margin: 0 auto; }
+.pipe-mobile__line, .pipe-mobile__progress { position: absolute; z-index: 0; top: 24px; bottom: 24px; left: 23px; width: 6px; border-radius: 999px; }
+.pipe-mobile__line { background: rgb(15 41 74 / 16%); }
+.pipe-mobile__progress { bottom: auto; height: calc(100% - 48px); background: tokens.$color-water; transform: scaleY(0); transform-origin: top center; }
+.pipe-mobile__steps { display: flex; flex-direction: column; gap: 24px; margin: 0; padding: 0; list-style: none; }
+.pipe-mobile__step { position: relative; z-index: 1; display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: start; gap: 16px; }
+.pipe-mobile__node { display: grid; width: 52px; height: 52px; place-items: center; border: 3px solid tokens.$color-navy; border-radius: 50%; color: tokens.$color-navy; background: tokens.$color-surface; font-weight: 700; }
+.pipe-mobile__card { padding: 16px; border: 1px solid tokens.$color-border; border-radius: 8px; background: tokens.$color-white; box-shadow: 0 8px 24px rgb(15 41 74 / 6%); }
+.pipe-mobile__card h3 { margin-bottom: 8px; color: tokens.$color-navy; font-size: 1.125rem; }
+.pipe-mobile__card p { margin: 0; color: tokens.$color-text-muted; }
+.roadmap-section__cta { margin-top: 32px; text-align: center; }
+
+@include mixins.media-up(sm) { .pipe-step { padding: 24px; } }
+@include mixins.media-up(lg) {
+  .roadmap-section { min-height: calc(100vh - 72px); display: flex; flex-direction: column; justify-content: center; padding: 20px 0 24px; background-color: #F8FAFC; position: relative; z-index: 2; }
+  .roadmap-section > .container { width: 100%; }
+  .roadmap-section__header { margin-bottom: 8px; }
+  .roadmap-section__header h2 { margin-bottom: 8px; font-size: clamp(1.35rem, 2vw, 1.8rem); }
+  .roadmap-section__eyebrow { margin-bottom: 4px; }
+  .roadmap-section__intro { font-size: clamp(.85rem, 1vw, 1rem); line-height: 1.35; }
+  .pipe-stage { position: relative; width: 100%; aspect-ratio: 12 / 5; margin: 0; }
+  .pipe-stage__svg { width: 100%; height: 100%; display: block; }
+  .pipe-step { padding: 12px 16px; border-radius: 12px; background: #FFFFFF; border: 1px solid rgb(15 41 74 / 12%); box-shadow: 0 8px 24px rgb(15 41 74 / 6%); }
+  .pipe-step h3 { font-size: clamp(.92rem, 1vw, 1.05rem); }
+  .pipe-step p { font-size: clamp(.76rem, .85vw, .86rem); }
+  .pipe-step--1 { top: -1%; left: 15%; width: 26%; }
+  .pipe-step--2 { top: 32%; left: 32%; width: 26%; }
+  .pipe-step--3 { top: 66%; left: 22%; width: 28%; }
+  .pipe-step--4 { top: 73%; left: 72%; width: 27%; }
+  .roadmap-section__cta { margin-top: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pipe-step { transform: none; }
+}

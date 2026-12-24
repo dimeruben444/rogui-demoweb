@@ -1,0 +1,9 @@
+@use '../abstracts/variables' as tokens;
+
+.btn-rogi { display: inline-flex; align-items: center; justify-content: center; gap: tokens.$space-1; min-height: 48px; padding: 12px 24px; border: 2px solid transparent; border-radius: 6px; font-weight: 700; text-align: center; text-decoration: none; transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+.btn-rogi--primary { color: tokens.$color-white; background: tokens.$color-accent; }
+.btn-rogi--primary:hover, .btn-rogi--primary:focus { color: tokens.$color-white; background: #991B1B; }
+.btn-rogi--outline { color: tokens.$color-navy; background: transparent; border-color: tokens.$color-navy; }
+.btn-rogi--outline:hover, .btn-rogi--outline:focus { color: tokens.$color-white; background: tokens.$color-navy; }
+.btn-rogi--call { color: tokens.$color-navy; background: tokens.$color-white; border-color: tokens.$color-white; }
+.btn-rogi--call:hover, .btn-rogi--call:focus { color: tokens.$color-white; background: transparent; }
