@@ -107,9 +107,108 @@
         </div>
       </div>
     </section>
-    <!-- CORTE 2: SERVICIOS Y CATÁLOGO -->
-    <!-- CORTE 3: ROADMAP PRESUPUESTO Y FAQ -->
-  </main>
+    <section class="services-section py-5" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <header class="services-section__header">
+          <p class="services-section__eyebrow">INSTALACIONES, MANTENIMIENTO Y AVERÍAS</p>
+          <h2 id="services-title">Soluciones técnicas con presupuesto cerrado</h2>
+        </header>
+        <div class="services-bento row g-4">
+          <article class="col-12 col-lg-6">
+            <div class="service-card service-card--main h-100">
+              <span class="service-card__badge">INSTALADOR AUTORIZADO RITE</span>
+              <svg class="service-card__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 37h32M12 32V14l12-6 12 6v18M18 32v-8h12v8M17 17h.01M24 17h.01M31 17h.01" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <h3>Calderas, Aerotermia y Climatización</h3>
+              <p>Instalaciones eficientes y dimensionadas para viviendas y comunidades.</p>
+              <ul><li>Calderas de condensación y aerotermia</li><li>Circuitos, radiadores y suelo radiante</li><li>Purgado, equilibrado y puesta en marcha</li></ul>
+              <a class="btn-rogi btn-rogi--primary" href="https://wa.me/34610367812?text=Hola%2C%20quiero%20presupuesto%20para%20calderas%2C%20aerotermia%20o%20climatizaci%C3%B3n.">Consultar instalación</a>
+            </div>
+          </article>
+          <div class="col-12 col-lg-6">
+            <div class="service-card__stack">
+              <article class="service-card service-card--secondary">
+                <span class="service-card__number">02</span>
+                <h3>Instalaciones de Gas y Agua</h3>
+                <p>Boletines, acometidas y redes interiores renovadas con materiales duraderos.</p>
+                <ul><li>Certificados y boletines oficiales</li><li>Montantes, multicapa y PEX</li></ul>
+                <a class="service-card__link" href="https://wa.me/34610367812?text=Hola%2C%20quiero%20presupuesto%20para%20una%20instalaci%C3%B3n%20de%20gas%20o%20agua.">Consultar por WhatsApp</a>
+              </article>
+              <article class="service-card service-card--secondary">
+                <span class="service-card__number">03</span>
+                <h3>Reformas de Baño y Cocina</h3>
+                <p>Renovación de fontanería y saneamiento para adaptar cada estancia.</p>
+                <ul><li>Redes de agua fría y caliente</li><li>Fontanería empotrada y grifería</li><li>Cambio de bañera por ducha</li></ul>
+                <a class="service-card__link" href="https://wa.me/34610367812?text=Hola%2C%20quiero%20presupuesto%20para%20una%20reforma%20de%20ba%C3%B1o%20o%20cocina.">Consultar por WhatsApp</a>
+              </article>
+            </div>
+          </div>
+        </div>
+        <aside class="service-emergency" aria-label="Urgencias en Madrid">
+          <span class="service-emergency__badge">URGENCIAS · 24H</span>
+          <p>¿Fuga activa, corte de gas o avería urgente en Madrid? Envíanos vídeo por WhatsApp para valorar la intervención antes de desplazarnos.</p>
+          <a class="btn-rogi btn-rogi--primary" href="https://wa.me/34610367812?text=Hola%2C%20tengo%20una%20urgencia%20en%20Madrid.%20Os%20env%C3%ADo%20un%20v%C3%ADdeo%20para%20valorarla.">Valorar urgencia</a>
+        </aside>
+      </div>
+    </section>
+    <section class="catalog-section py-5" id="catalogo" aria-labelledby="catalog-title">
+      <div class="container">
+        <header class="catalog-section__header">
+          <p class="catalog-section__eyebrow">MATERIALES Y EQUIPAMIENTO HOMOLOGADO</p>
+          <h2 id="catalog-title">Catálogo Técnico</h2>
+        </header>
+        <div class="catalog-toolbar">
+          <div class="catalog-filters" role="group" aria-label="Filtrar catálogo por categoría">
+            <button class="catalog-filters__button is-active" type="button" data-catalog-filter="todos" aria-pressed="true">Todos</button>
+            <button class="catalog-filters__button" type="button" data-catalog-filter="distribucion" aria-pressed="false">Distribución y Control</button>
+            <button class="catalog-filters__button" type="button" data-catalog-filter="aerotermia" aria-pressed="false">Aerotermia y Climatización</button>
+          </div>
+          <div class="catalog-controls d-none d-md-flex" aria-label="Controles del carrusel">
+            <button class="catalog-controls__button" type="button" data-catalog-prev aria-label="Mostrar productos anteriores">←</button>
+            <button class="catalog-controls__button" type="button" data-catalog-next aria-label="Mostrar productos siguientes">→</button>
+          </div>
+        </div>
+        <div class="catalog-track" aria-label="Productos técnicos" tabindex="0">
+          <article class="catalog-card" data-category="distribucion" data-product="colector">
+            <img class="catalog-card__image" src="assets/images/prod-giacomini-colector.webp" alt="Colector de distribución Giacomini" width="800" height="600" loading="lazy">
+            <div class="catalog-card__body"><span class="catalog-card__brand">Giacomini</span><h3>Colector de Distribución Giacomini</h3><ul><li>Equilibrado hidráulico</li><li>Caudalímetros integrados y bypass de presión</li></ul><div class="catalog-card__actions"><button class="btn-rogi btn-rogi--outline" type="button" data-modal-product="colector">Ficha técnica</button><a class="btn-rogi btn-rogi--primary" href="https://wa.me/34610367812?text=Hola%2C%20quiero%20presupuesto%20para%20Colector%20de%20Distribuci%C3%B3n%20Giacomini.">Pedir presupuesto</a></div></div>
+          </article>
+          <article class="catalog-card" data-category="distribucion" data-product="desfangador">
+            <img class="catalog-card__image" src="assets/images/prod-giacomini-desfangador.webp" alt="Desfangador magnético Giacomini" width="800" height="600" loading="lazy">
+            <div class="catalog-card__body"><span class="catalog-card__brand">Giacomini</span><h3>Desfangador Magnético Giacomini</h3><ul><li>Retención de lodos y partículas férricas</li><li>Protección para calderas de condensación</li></ul><div class="catalog-card__actions"><button class="btn-rogi btn-rogi--outline" type="button" data-modal-product="desfangador">Ficha técnica</button><a class="btn-rogi btn-rogi--primary" href="https://wa.me/34610367812?text=Hola%2C%20quiero%20presupuesto%20para%20Desfangador%20Magn%C3%A9tico%20Giacomini.">Pedir presupuesto</a></div></div>
+          </article>
+          <article class="catalog-card" data-category="distribucion" data-product="reductor">
+            <img class="catalog-card__image" src="assets/images/prod-giacomini-reductor.webp" alt="Válvula reductora de presión Giacomini con manómetro" width="800" height="600" loading="lazy">
+            <div class="catalog-card__body"><span class="catalog-card__brand">Giacomini</span><h3>Válvula Reductora de Presión Giacomini</h3><ul><li>Manómetro de precisión</li><li>Membrana de latón para redes domésticas</li></ul><div class="catalog-card__actions"><button class="btn-rogi btn-rogi--outline" type="button" data-modal-product="reductor">Ficha técnica</button><a class="btn-rogi btn-rogi--primary" href="https://wa.me/34610367812?text=Hola%2C%20quiero%20presupuesto%20para%20V%C3%A1lvula%20Reductora%20de%20Presi%C3%B3n%20Giacomini.">Pedir presupuesto</a></div></div>
+          </article>
+          <article class="catalog-card" data-category="aerotermia" data-product="unidad-exterior">
+            <img class="catalog-card__image" src="assets/images/prod-aerotermia-exterior.webp" alt="Unidad exterior de bomba de calor para aerotermia" width="800" height="600" loading="lazy">
+            <div class="catalog-card__body"><span class="catalog-card__brand">Aerotermia R32</span><h3>Unidad Exterior Bomba de Calor Aerotermia</h3><ul><li>Tecnología Inverter R32</li><li>Alta eficiencia estacional A+++ para calefacción y refrigeración</li></ul><div class="catalog-card__actions"><button class="btn-rogi btn-rogi--outline" type="button" data-modal-product="unidad-exterior">Ficha técnica</button><a class="btn-rogi btn-rogi--primary" href="https://wa.me/34610367812?text=Hola%2C%20quiero%20presupuesto%20para%20Unidad%20Exterior%20Bomba%20de%20Calor%20Aerotermia.">Pedir presupuesto</a></div></div>
+          </article>
+          <article class="catalog-card" data-category="aerotermia" data-product="torre-hidraulica">
+            <img class="catalog-card__image" src="assets/images/prod-aerotermia-interior.webp" alt="Torre hidráulica interior de aerotermia" width="800" height="600" loading="lazy">
+            <div class="catalog-card__body"><span class="catalog-card__brand">Aerotermia R32</span><h3>Torre Hidráulica Interior Aerotermia</h3><ul><li>Acumulador ACS integrado</li><li>Control electrónico modulante y grupo hidráulico compacto</li></ul><div class="catalog-card__actions"><button class="btn-rogi btn-rogi--outline" type="button" data-modal-product="torre-hidraulica">Ficha técnica</button><a class="btn-rogi btn-rogi--primary" href="https://wa.me/34610367812?text=Hola%2C%20quiero%20presupuesto%20para%20Torre%20Hidr%C3%A1ulica%20Interior%20Aerotermia.">Pedir presupuesto</a></div></div>
+          </article>
+          <article class="catalog-card" data-category="distribucion" data-product="valvula-termostatica">
+            <img class="catalog-card__image" src="assets/images/prod-giacomini-valvula.webp" alt="Válvula termostática Giacomini para radiador" width="800" height="600" loading="lazy">
+            <div class="catalog-card__body"><span class="catalog-card__brand">Giacomini</span><h3>Válvula Termostática Giacomini</h3><ul><li>Cabezal graduado para radiadores</li><li>Regulación y ahorro energético según diseño RITE</li></ul><div class="catalog-card__actions"><button class="btn-rogi btn-rogi--outline" type="button" data-modal-product="valvula-termostatica">Ficha técnica</button><a class="btn-rogi btn-rogi--primary" href="https://wa.me/34610367812?text=Hola%2C%20quiero%20presupuesto%20para%20V%C3%A1lvula%20Termost%C3%A1tica%20Giacomini.">Pedir presupuesto</a></div></div>
+          </article>
+        </div>
+        <div class="catalog-progress" role="progressbar" aria-label="Avance del carrusel de productos" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="catalog-progress__fill"></span></div>
+      </div>
+    </section>
+  <div class="modal-rogi" id="modal-producto" role="dialog" aria-modal="true" aria-labelledby="modal-producto-title" aria-describedby="modal-producto-description" hidden>
+    <div class="modal-rogi__backdrop" data-modal-close>
+      <section class="modal-rogi__panel" role="document" tabindex="-1">
+        <button class="modal-rogi__close" type="button" aria-label="Cerrar ficha técnica" data-modal-close>×</button>
+        <p class="modal-rogi__eyebrow">FICHA TÉCNICA</p>
+        <h2 id="modal-producto-title"></h2>
+        <img class="modal-rogi__image" id="modal-producto-image" src="" alt="">
+        <p id="modal-producto-description"></p>
+        <div class="modal-rogi__table-wrap"><table class="modal-rogi__table"><tbody id="modal-producto-specs"></tbody></table></div>
+        <a class="btn-rogi btn-rogi--primary" id="modal-producto-cta" href="https://wa.me/34610367812">Consultar disponibilidad y presupuesto</a>
+      </section>
+    </div>
+  </div>
   <footer class="site-footer" id="contacto">
     <div class="container">
       <div class="row g-4">
@@ -135,5 +234,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="js/pipe-animation.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/modal.js"></script>
 </body>
 </html>

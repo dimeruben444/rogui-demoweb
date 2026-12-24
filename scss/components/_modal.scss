@@ -1,0 +1,21 @@
+@use '../abstracts/variables' as tokens;
+
+.modal-rogi[hidden] { display: none; }
+.modal-rogi { position: fixed; z-index: 2000; inset: 0; overflow-y: auto; }
+.modal-rogi__backdrop { display: grid; min-height: 100%; place-items: center; padding: 24px; background: rgb(15 41 74 / 65%); }
+.modal-rogi__panel { position: relative; width: min(100%, 680px); max-height: calc(100vh - 48px); overflow-y: auto; padding: 32px; border-radius: 12px; color: tokens.$color-text; background: tokens.$color-surface; box-shadow: 0 24px 64px rgb(15 41 74 / 30%); }
+.modal-rogi__panel h2 { margin: 0 40px 16px 0; color: tokens.$color-navy; font-family: tokens.$font-display; font-size: clamp(1.5rem, 4vw, 2rem); }
+.modal-rogi__panel > p:not(.modal-rogi__eyebrow) { color: tokens.$color-text-muted; }
+.modal-rogi__eyebrow { margin-bottom: 8px; color: tokens.$color-accent; font-size: .75rem; font-weight: 700; letter-spacing: .08em; }
+.modal-rogi__close { position: absolute; z-index: 1; top: 16px; right: 16px; display: grid; width: 44px; height: 44px; place-items: center; border: 0; border-radius: 50%; color: tokens.$color-navy; background: tokens.$color-surface-muted; font-size: 1.75rem; line-height: 1; cursor: pointer; }
+.modal-rogi__image { display: block; width: 100%; max-height: 320px; margin: 16px 0 24px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: tokens.$color-surface-muted; }
+.modal-rogi__table-wrap { margin: 24px 0; overflow-x: auto; }
+.modal-rogi__table { width: 100%; border-collapse: collapse; background: tokens.$color-white; }
+.modal-rogi__table th, .modal-rogi__table td { padding: 12px 16px; border-bottom: 1px solid tokens.$color-border; text-align: left; vertical-align: top; }
+.modal-rogi__table th { width: 30%; color: tokens.$color-navy; }
+body.has-open-modal { overflow: hidden; }
+
+@media (max-width: 575.98px) {
+  .modal-rogi__backdrop { padding: 16px; }
+  .modal-rogi__panel { padding: 24px; }
+}
